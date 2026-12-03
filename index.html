@@ -579,7 +579,7 @@
         <div class="hero-cta">
           <a href="#projects" class="btn-primary" data-i18n="heroCta1">Projektek megtekintése</a>
           <a href="#contact" class="btn-ghost" data-i18n="heroCta2">Kapcsolatfelvétel</a>
-          <a href="CV_Magyar.pdf" download class="btn-cv" id="cv-btn" aria-label="CV letöltése">
+          <a href="CV_Karasz_Barna_HU.pdf" download class="btn-cv" id="cv-btn" aria-label="CV letöltése">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span data-i18n="cvBtn">CV letöltése</span>
           </a>
@@ -1648,7 +1648,7 @@
     });
     localStorage.setItem("portfolio-lang", lang);
     var btn = document.getElementById("cv-btn");
-    if (btn) btn.href = lang === "en" ? "CV__English.pdf" : "CV_Magyar.pdf";
+    if (btn) btn.href = lang === "en" ? "CV_Karasz_Barna_EN.pdf" : "CV_Karasz_Barna_HU.pdf";
     document.dispatchEvent(new CustomEvent("portfolio-lang-changed", { detail: lang }));
   }
 
@@ -1728,7 +1728,7 @@
   document.addEventListener('portfolio-lang-changed', function(e) {
     var btn = document.getElementById('cv-btn');
     if (!btn) return;
-    btn.href = e.detail === 'en' ? 'CV__English.pdf' : 'CV_Magyar.pdf';
+    btn.href = e.detail === 'en' ? 'CV_Karasz_Barna_EN.pdf' : 'CV_Karasz_Barna_HU.pdf';
   });
 })();
 </script>
