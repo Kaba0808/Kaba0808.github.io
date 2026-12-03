@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kárász Barna — Portfolio</title>
-  <meta name="description" content="Kárász Barna mérnökinformatikus hallgató portfóliója — projektek, tanulmányok, készségek.">
+  <meta name="description" content="Kárász Barna mérnökinformatikus hallgató portfóliója: beágyazott rendszerek, ipari automatizálás, projektek és tanulmányok.">
   <meta property="og:title" content="Kárász Barna — Portfolio">
-  <meta property="og:description" content="Mérnökinformatikus hallgató, Szegedi Tudományegyetem. Robotika, mobilfejlesztés, adatbázisok.">
+  <meta property="og:description" content="Mérnökinformatikus hallgató, Szegedi Tudományegyetem. Beágyazott rendszerek (STM32, FreeRTOS), PLC, robotika, gépi tanulás.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&display=swap" rel="stylesheet">
@@ -525,7 +525,7 @@
   </style>
 </head>
 <body>
-  <a href="#main-content" class="skip-link">Ugrás a tartalomhoz</a>
+  <a href="#main-content" class="skip-link" data-i18n="skipLink">Ugrás a tartalomhoz</a>
 
   <header>
     <nav class="nav-inner" aria-label="Főnavigáció">
@@ -540,6 +540,7 @@
       <ul class="nav-links" id="nav-links" role="list">
         <li><a href="#about" data-i18n="navAbout">Rólam</a></li>
         <li><a href="#experience" data-i18n="navExp">Tapasztalat</a></li>
+        <li><a href="#awards" data-i18n="navAwards">Díjak</a></li>
         <li><a href="#education" data-i18n="navEdu">Tanulmányok</a></li>
         <li><a href="#projects" data-i18n="navProjects">Projektek</a></li>
         <li><a href="#skills" data-i18n="navSkills">Készségek</a></li>
@@ -566,15 +567,15 @@
       <div class="hero-content">
         <p class="hero-eyebrow" data-i18n="heroEyebrow">Pályakezdő mérnökinformatikus · SZTE</p>
         <h1 class="hero-name">Kárász<br><em>Barna Kristóf‎ ‎ </em></h1>
-        <p class="hero-sub" data-i18n="heroSub">Kíváncsi és problémamegoldó szemléletű fejlesztő, aki rendszerekben gondolkodik és praktikus megoldásokra törekszik.</p>
+        <p class="hero-sub" data-i18n="heroSub">Beágyazott rendszerekkel és ipari automatizálással foglalkozom: STM32, FreeRTOS, PLC és robotprogramozás.</p>
         <div class="hero-tags">
-          <span class="tag">Robotika</span>
-          <span class="tag">C / Java</span>
+          <span class="tag">STM32</span>
+          <span class="tag">FreeRTOS</span>
+          <span class="tag">Embedded C</span>
+          <span class="tag">PLC / SCADA</span>
+          <span class="tag">ABB RAPID</span>
           <span class="tag">Python</span>
-          <span class="tag">Android</span>
-          <span class="tag">MySQL</span>
-          <span class="tag">MATLAB</span>
-          <span class="tag">Szeged</span>
+          <span class="tag">Java</span>
         </div>
         <div class="hero-cta">
           <a href="#projects" class="btn-primary" data-i18n="heroCta1">Projektek megtekintése</a>
@@ -614,11 +615,11 @@
         <div class="about-text reveal">
           <p class="section-eyebrow" data-i18n="aboutEyebrow">Rólam</p>
           <h2 id="about-heading" class="section-title" style="margin-bottom:var(--space-6)" data-i18n-html="aboutHeading">
-            <span class="highlight-bar">Rendszerekben</span><br>gondolkodó.
+            <span class="highlight-bar">Hardverközeli</span><br>fejlesztés.
           </h2>
-          <p data-i18n="aboutP1">Harmadéves mérnökinformatikus hallgató vagyok a Szegedi Tudományegyetemen, kíváncsi és problémamegoldó szemlélettel. Szeretek rendszerekben gondolkodni, új ismereteket elsajátítani, és kreatív megoldásokat találni a felmerülő kihívásokra.</p>
-          <p data-i18n="aboutP2">Mindig a működő, praktikus megoldásokra törekszem. Tapasztalatom van ipari robotprogramozásban (ABB/RAPID), mobilalkalmazás-fejlesztésben (Android), adatbázis-kezelésben (MySQL/PHP) és MATLAB alapú jelfeldolgozásban egyaránt.</p>
-          <p data-i18n="aboutP3">Emellett szervező és koordinációs tapasztalattal rendelkezem az Ozora Fesztiválon és a Móra Szakkollégium interdiszciplináris konferenciáján keresztül.</p>
+          <p data-i18n="aboutP1">Negyedéves mérnökinformatikus hallgató vagyok a Szegedi Tudományegyetemen. Leginkább a beágyazott rendszerek és az ipari automatizálás érdekelnek, és szeretem, ha a kódom egy valódi eszközön fut.</p>
+          <p data-i18n="aboutP2">2026 júliusa és októbere között az Optin Kft.-nél voltam szakmai gyakorlaton, ahol egy időjárás-állomás STM32-alapú szoftverén dolgoztam FreeRTOS alatt. Szakdolgozatomban az AES, a SPECK, a LEA és az Ascon futásidejét, kódméretét és veremigényét mértem ARM Cortex-M4 mikrovezérlőn, saját mérőprogrammal.</p>
+          <p data-i18n="aboutP3">Az egyetemen ABB ipari robotot és PLC-ket programoztam, emellett Android-, adatbázis- és webes projekteken dolgoztam. A K&amp;H STEM 2026 pályázatra magyar nyelvű csalóhívásokat felismerő prototípust készítettem, és 2026-ban csapatommal megnyertük a UniTech Simulation Competitiont. A Móra Szakkollégium interdiszciplináris konferenciájának szervezésében is részt veszek.</p>
         </div>
         <div class="about-stats reveal">
           <div class="stat-card">
@@ -626,12 +627,12 @@
             <div class="stat-label" data-i18n="statLabel1">Évfolyam, SZTE</div>
           </div>
           <div class="stat-card">
-            <div class="stat-number">14</div>
-            <div class="stat-label" data-i18n="statLabel2">Projektek</div>
+            <div class="stat-number">16</div>
+            <div class="stat-label" data-i18n="statLabel2">Projekt</div>
           </div>
           <div class="stat-card">
-            <div class="stat-number">6+</div>
-            <div class="stat-label" data-i18n="statLabel3">Technológia</div>
+            <div class="stat-number">1.</div>
+            <div class="stat-label" data-i18n="statLabel3">hely, UniTech 2026</div>
           </div>
           <div class="stat-card">
             <div class="stat-number">3</div>
@@ -661,10 +662,10 @@
             </svg>
           </div>
           <div>
-            <div class="exp-role" data-i18n="expRole3">Fejlesztő mérnök</div>
+            <div class="exp-role" data-i18n="expRole3">Fejlesztőmérnök – szakmai gyakorlat</div>
             <div class="exp-org" data-i18n="expOrg3">Optin Kft.</div>
-            <div class="exp-meta">2026 </div>
-            <div class="exp-desc" data-i18n="expDesc3">STM32 alapú beágyazott szoftver fejlesztése meteorológiai állomás projekten, FreeRTOS, szenzorintegráció, Modbus, I2C és UART kommunikáció, valamint energiahatékony működés és funkcionális tesztelés.</div>
+            <div class="exp-meta" data-i18n="expMeta3">2026. 07. – 2026. 10.</div>
+            <div class="exp-desc" data-i18n="expDesc3">Időjárás-állomás beágyazott szoftverén dolgoztam STM32 mikrovezérlőn, FreeRTOS alatt, C nyelven. Szenzorokat illesztettem I²C- és UART-kapcsolaton, az adatok Modbus protokollon mentek tovább. Foglalkoztam az alacsony fogyasztású működéssel és a funkcionális teszteléssel is.</div>
           </div>
         </div>
         <div class="exp-item">
@@ -675,10 +676,10 @@
             </svg>
           </div>
           <div>
-            <div class="exp-role" data-i18n="expRole1">Interdiszciplináris Konferencia Szervező</div>
+            <div class="exp-role" data-i18n="expRole1">Konferenciaszervező</div>
             <div class="exp-org" data-i18n="expOrg1">Móra Szakkollégium</div>
             <div class="exp-meta">2024 – 2026</div>
-            <div class="exp-desc" data-i18n="expDesc1">Konferencia szervezése és résztvevők koordinálása.</div>
+            <div class="exp-desc" data-i18n="expDesc1">A szakkollégium interdiszciplináris konferenciájának szervezése, a résztvevők koordinálása.</div>
           </div>
         </div>
         <div class="exp-item">
@@ -690,11 +691,35 @@
             </svg>
           </div>
           <div>
-            <div class="exp-role" data-i18n="expRole2">IT Koordinátor és Support</div>
+            <div class="exp-role" data-i18n="expRole2">IT-koordinátor és support</div>
             <div class="exp-org" data-i18n="expOrg2">Ozora Fesztivál</div>
             <div class="exp-meta">2024</div>
-            <div class="exp-desc" data-i18n="expDesc2">Külföldi fesztiválozók segítése és koordinálása a regisztrációs
-              folyamatok során.</div>
+            <div class="exp-desc" data-i18n="expDesc2">Külföldi látogatók segítése és koordinálása a regisztráció során.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- AWARDS -->
+    <section class="section" id="awards" aria-labelledby="awards-heading">
+      <div class="section-header reveal">
+        <div>
+          <p class="section-eyebrow" data-i18n="awardsEyebrow">Eredmények</p>
+          <h2 id="awards-heading" class="section-title" data-i18n="awardsHeading">Díjak és versenyek</h2>
+        </div>
+      </div>
+      <div class="exp-list reveal">
+        <div class="exp-item">
+          <div class="exp-icon-wrap" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 21h8M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>
+          </div>
+          <div>
+            <div class="exp-role" data-i18n="awardRole1">UniTech Simulation Competition 2026 – 1. helyezés</div>
+            <div class="exp-org" data-i18n="awardOrg1">EcoSim Kft. · DanGer Barons csapat</div>
+            <div class="exp-meta" data-i18n="awardMeta1">2026. november</div>
+            <div class="exp-desc" data-i18n="awardDesc1">Üzleti szimulációs csapatverseny, amelyben egy gyártó vállalatot kellett irányítani négy döntési perióduson át. Kb. 100 csapat közül a selejtezőn és az elődöntőn át jutottunk a döntőbe, ahol első helyen végeztünk. A döntésekhez saját, böngészőben futó döntéstámogató eszközt készítettünk.</div>
           </div>
         </div>
       </div>
@@ -707,7 +732,7 @@
       <div class="section-header reveal">
         <div>
           <p class="section-eyebrow" data-i18n="eduEyebrow">Tanulmányok</p>
-          <h2 id="edu-heading" class="section-title" data-i18n="eduHeading">Oktatás & Képzés</h2>
+          <h2 id="edu-heading" class="section-title" data-i18n="eduHeading">Oktatás és képzés</h2>
         </div>
       </div>
       <div class="edu-two-col reveal">
@@ -717,9 +742,19 @@
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
             </div>
             <div>
-              <div class="edu-degree" data-i18n="eduDeg1">Mérnökinformatikus BSc.</div>
-              <div class="edu-school" data-i18n="eduSchool1">Szegedi Tudományegyetem</div>
-              <div class="edu-meta" data-i18n="eduMeta1">Szeged · 2023 – folyamatban (2027 tervezett végzés)</div>
+              <div class="edu-degree" data-i18n="eduDeg1">Mérnökinformatikus BSc</div>
+              <div class="edu-school" data-i18n="eduSchool1">Szegedi Tudományegyetem, Természettudományi és Informatikai Kar</div>
+              <div class="edu-meta" data-i18n="eduMeta1">Szeged · 2023 – (várható végzés: 2027)</div>
+            </div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-icon-wrap" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+            </div>
+            <div>
+              <div class="edu-degree" data-i18n="eduDeg3">Szakdolgozat: Lightweight kriptográfiai algoritmusok teljesítményelemzése erőforrás-korlátozott rendszerekre</div>
+              <div class="edu-school" data-i18n="eduSchool3">Számítástudomány Alapjai Tanszék · témavezető: Dr. Békési József</div>
+              <div class="edu-meta" data-i18n="eduMeta3">2026 · AES, SPECK, LEA, Ascon · STM32L432KC (ARM Cortex-M4)</div>
             </div>
           </div>
           <div class="edu-item">
@@ -727,9 +762,9 @@
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
             </div>
             <div>
-              <div class="edu-degree" data-i18n="eduDeg2">Érettségi — Emelt szintű Matematika</div>
+              <div class="edu-degree" data-i18n="eduDeg2">Érettségi — emelt szintű matematika, fizika fakultáció</div>
               <div class="edu-school" data-i18n="eduSchool2">Ciszterci Rend Nagy Lajos Gimnáziuma és Kollégiuma</div>
-              <div class="edu-meta" data-i18n="eduMeta2">2019 – 2023 · Emelt óraszámú Informatika-Matematika osztály</div>
+              <div class="edu-meta" data-i18n="eduMeta2">2019 – 2023 · emelt óraszámú informatika–matematika osztály</div>
             </div>
           </div>
         </div>
@@ -737,14 +772,15 @@
           <div class="coursework-title" data-i18n="courseTitle">Releváns tantárgyak</div>
           <ul class="coursework-list" role="list" data-i18n-list="courses">
             <li>Programozás (C, Java)</li>
+            <li>Mikrovezérlők alkalmazástechnikája labor (C)</li>
+            <li>Irányítástechnika</li>
+            <li>PLC- és SCADA-rendszerek</li>
+            <li>Ipari hálózatok</li>
+            <li>Mérés és adatgyűjtés</li>
+            <li>Intelligens rendszerek</li>
             <li>Adatbázisok</li>
             <li>Mobilalkalmazás-fejlesztés</li>
-            <li>Mikrovezérlők alkalmazástechnikája labor (C)</li>
             <li>Szoftverfejlesztési folyamatok</li>
-            <li>Irányítástechnika</li>
-            <li>PLC és SCADA rendszerek</li>
-            <li>Ipari hálózatok</li>
-            <li>Intelligens rendszerek</li>
           </ul>
         </div>
       </div>
@@ -761,7 +797,7 @@
         </div>
         <a href="https://github.com/Kaba0808" target="_blank" rel="noopener noreferrer" class="btn-ghost" style="align-self:center">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-          <span data-i18n="allRepos">Összes repo</span>
+          <span data-i18n="allRepos">Összes repó</span>
         </a>
       </div>
 
@@ -769,12 +805,54 @@
         <!-- ── 2026 ── -->
         <div class="year-label"><span>2026</span></div>
 
+        <!-- 15. Thesis -->
+        <article class="project-card">
+          <div class="project-card-header">
+            <div class="project-category" data-i18n="projCat15">Szakdolgozat · Beágyazott rendszerek · 2026</div>
+            <h3 class="project-title" data-i18n="projTitle15">Lightweight kriptográfia mérése STM32-n</h3>
+            <p class="project-desc" data-i18n="projDesc15">Az AES-128, a SPECK 128/128, a LEA-128 és az Ascon-AEAD128 összehasonlítása STM32L432KC mikrovezérlőn, hat fordítói optimalizációs szinten. Saját C-mérőprogram (ciklusszámlálás a DWT-egységgel, önellenőrzés hivatalos tesztvektorokkal), Python-kiértékelés a kódméretre és a veremigényre.</p>
+          </div>
+          <div class="project-card-body">
+            <div class="project-tech">
+              <span class="tech-tag">STM32</span>
+              <span class="tech-tag">ARM Cortex-M4</span>
+              <span class="tech-tag">C</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag" data-i18n="tagCrypto">Kriptográfia</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 16. NORMA -->
+        <article class="project-card">
+          <div class="project-card-header">
+            <div class="project-category" data-i18n="projCat16">K&amp;H STEM pályamű · Gépi tanulás · 2026</div>
+            <h3 class="project-title" data-i18n="projTitle16">NORMA – csalóhívás-felismerés magyar nyelvű hívásokban</h3>
+            <p class="project-desc" data-i18n="projDesc16">Valós idejű, magyarázható csalóhívás-felismerő prototípus a K&amp;H STEM 2026 pályázatra. A hívás Whisperrel készült átiratából finomhangolt huBERT-modellek ismerik fel, milyen szerepben lép fel a hívó és mit kér. Egy szerep–kérés normamátrix dönti el, szokatlan-e a kérés, és a riasztás indoklást is ad (pl. „a hívó banknak mondja magát, és SMS-kódot kér”). Szintetikus teszthalmazokon kb. 0,97-es, 24 valódi hívásfelvételen 0,91-es AUC.</p>
+          </div>
+          <div class="project-card-body">
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">PyTorch</span>
+              <span class="tech-tag">Whisper ASR</span>
+              <span class="tech-tag">huBERT</span>
+              <span class="tech-tag">NLP</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Kaba0808/norma-vishing-hu" target="_blank" rel="noopener noreferrer" class="project-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
         <!-- 14. Optin work experience -->
         <article class="project-card">
           <div class="project-card-header">
             <div class="project-category" data-i18n="projCat14">Szakmai gyakorlat · Beágyazott rendszerek · 2026</div>
-            <h3 class="project-title" data-i18n="projTitle14">STM32 alapú beágyazott rendszer fejlesztése</h3>
-            <p class="project-desc" data-i18n="projDesc14">Szakmai gyakorlat az Optin Informatikai és Szolgáltató Kft.-nél, meteorológiai állomás beágyazott szoftverének fejlesztésében. STM32 mikrokontrollerek és FreeRTOS használata, szenzorok hardverközeli integrációja, Modbus, I2C és UART kommunikáció, valamint energiahatékony működés és funkcionális tesztelés.</p>
+            <h3 class="project-title" data-i18n="projTitle14">STM32-alapú beágyazott rendszer fejlesztése</h3>
+            <p class="project-desc" data-i18n="projDesc14">Szakmai gyakorlat az Optin Informatikai és Szolgáltató Kft.-nél: egy időjárás-állomás beágyazott szoftverének fejlesztése STM32 mikrovezérlőn, FreeRTOS alatt. Szenzorillesztés I²C- és UART-kapcsolaton, Modbus-kommunikáció, alacsony fogyasztású működés és funkcionális tesztelés.</p>
           </div>
           <div class="project-card-body">
             <div class="project-tech">
@@ -782,7 +860,7 @@
               <span class="tech-tag">FreeRTOS</span>
               <span class="tech-tag">Embedded C</span>
               <span class="tech-tag">Modbus</span>
-              <span class="tech-tag">I2C</span>
+              <span class="tech-tag">I²C</span>
               <span class="tech-tag">UART</span>
             </div>
           </div>
@@ -792,14 +870,14 @@
         <article class="project-card">
           <div class="project-card-header">
             <div class="project-category" data-i18n="projCat10">Méréstechnika · 2026</div>
-            <h3 class="project-title" data-i18n="projTitle10">Mérés és Adatgyűjtés Labor Jegyzőkönyvek</h3>
-            <p class="project-desc" data-i18n="projDesc10">Jupyter Notebook alapú mérési feladatok és dokumentáció a Mérés és Adatgyűjtés labor kurzushoz — 2025/26-os tanév tavaszi félév.</p>
+            <h3 class="project-title" data-i18n="projTitle10">Mérés és adatgyűjtés labor – jegyzőkönyvek</h3>
+            <p class="project-desc" data-i18n="projDesc10">Mérési feladatok és dokumentáció Jupyter Notebookban a Mérés és adatgyűjtés labor kurzushoz – 2025/26 tavaszi félév.</p>
           </div>
           <div class="project-card-body">
             <div class="project-tech">
               <span class="tech-tag">Jupyter Notebook</span>
               <span class="tech-tag">Python</span>
-              <span class="tech-tag">Adatgyűjtés</span>
+              <span class="tech-tag" data-i18n="tagDaq">Adatgyűjtés</span>
             </div>
             <div class="project-links">
               <a href="https://github.com/Kaba0808/Measurement-and-Data-Collection-Laboratory-Reports" target="_blank" rel="noopener noreferrer" class="project-link">
@@ -813,16 +891,16 @@
         <!-- 11. PLCs and SCADA -->
         <article class="project-card">
           <div class="project-card-header">
-            <div class="project-category" data-i18n="projCat11">PLC & SCADA · 2026</div>
-            <h3 class="project-title" data-i18n="projTitle11">PLC és SCADA Rendszerek</h3>
-            <p class="project-desc" data-i18n="projDesc11">Feladatok és dokumentáció a PLC és SCADA rendszerek kurzushoz — 2025/26-os tanév tavaszi félév. Ipari automatizálási folyamatok programozása és szimulációja.</p>
+            <div class="project-category" data-i18n="projCat11">PLC és SCADA · 2026</div>
+            <h3 class="project-title" data-i18n="projTitle11">PLC- és SCADA-rendszerek</h3>
+            <p class="project-desc" data-i18n="projDesc11">Feladatok és dokumentáció a PLC- és SCADA-rendszerek kurzushoz: ipari automatizálási folyamatok programozása és szimulációja – 2025/26 tavaszi félév.</p>
           </div>
           <div class="project-card-body">
             <div class="project-tech">
               <span class="tech-tag">PLC</span>
               <span class="tech-tag">SCADA</span>
-              <span class="tech-tag">CX ONE</span>
-              <span class="tech-tag">Automatizálás</span>
+              <span class="tech-tag">CX-One</span>
+              <span class="tech-tag" data-i18n="tagAutomation">Automatizálás</span>
             </div>
             <div class="project-links">
               <a href="https://github.com/Kaba0808/PLCs-and-SCADA-systems" target="_blank" rel="noopener noreferrer" class="project-link">
@@ -837,14 +915,14 @@
         <article class="project-card">
           <div class="project-card-header">
             <div class="project-category" data-i18n="projCat1">Szoftverfejlesztés · 2026</div>
-            <h3 class="project-title" data-i18n="projTitle1">Legyen Ön is Milliomos — Szoftverfejlesztési Projekt</h3>
-            <p class="project-desc" data-i18n="projDesc1">Kvíz-játék Python-ban a "Legyen Ön is Milliomos" formátumban. Megvalósított feature-ök: válaszlehetőségek véletlenszerű keverése dinamikus helyesség-ellenőrzéssel, igaz/hamis kérdéstípus kezelése és 25+ saját kérdés adatbázisa.</p>
+            <h3 class="project-title" data-i18n="projTitle1">Legyen Ön is milliomos – kvízjáték</h3>
+            <p class="project-desc" data-i18n="projDesc1">Kvízjáték Pythonban a „Legyen Ön is milliomos” mintájára: a válaszok véletlenszerű keverése, helyességellenőrzés, igaz/hamis kérdések és több mint 25 saját kérdés.</p>
           </div>
           <div class="project-card-body">
             <div class="project-tech">
               <span class="tech-tag">Python</span>
               <span class="tech-tag">OOP</span>
-              <span class="tech-tag">Szoftverfejlesztési folyamatok</span>
+              <span class="tech-tag" data-i18n="tagSwProc">Szoftverfejlesztési folyamatok</span>
             </div>
             <div class="project-links">
               <a href="https://github.com/Kaba0808/Fundamentals-of-Software-Development-Project" target="_blank" rel="noopener noreferrer" class="project-link">
@@ -862,13 +940,13 @@
         <article class="project-card">
           <div class="project-card-header">
             <div class="project-category" data-i18n="projCat12">Intelligens rendszerek · 2025–2026</div>
-            <h3 class="project-title" data-i18n="projTitle12">Intelligens Rendszerek Labor</h3>
-            <p class="project-desc" data-i18n="projDesc12">Labor feladatok és dokumentáció az Intelligens Rendszerek kurzushoz — 2025/26-os tanév őszi félév.</p>
+            <h3 class="project-title" data-i18n="projTitle12">Intelligens rendszerek labor</h3>
+            <p class="project-desc" data-i18n="projDesc12">Laborfeladatok és dokumentáció az Intelligens rendszerek kurzushoz – 2025/26 őszi félév.</p>
           </div>
           <div class="project-card-body">
             <div class="project-tech">
               <span class="tech-tag">HTML</span>
-              <span class="tech-tag">Intelligens rendszerek</span>
+              <span class="tech-tag" data-i18n="tagIntSys">Intelligens rendszerek</span>
             </div>
             <div class="project-links">
               <a href="https://github.com/Kaba0808/Intelligent-Systems-Laboratory" target="_blank" rel="noopener noreferrer" class="project-link">
@@ -883,14 +961,14 @@
         <article class="project-card">
           <div class="project-card-header">
             <div class="project-category" data-i18n="projCat2">Szoftverfejlesztés · 2025–2026</div>
-            <h3 class="project-title" data-i18n="projTitle2">Mario — Java Játék</h3>
-            <p class="project-desc" data-i18n="projDesc2">Mario-ihletett Java játékprojekt. Platformer játékmechanikák implementálása object-oriented elvekkel, mozgás, ütközésvizsgálat és játéklogika fejlesztése.</p>
+            <h3 class="project-title" data-i18n="projTitle2">Mario – Java-játék</h3>
+            <p class="project-desc" data-i18n="projDesc2">Mario ihlette platformjáték Javában: objektumorientált felépítés, mozgás, ütközésvizsgálat és játéklogika.</p>
           </div>
           <div class="project-card-body">
             <div class="project-tech">
               <span class="tech-tag">Java</span>
               <span class="tech-tag">OOP</span>
-              <span class="tech-tag">Game Development</span>
+              <span class="tech-tag" data-i18n="tagGameDev">Játékfejlesztés</span>
             </div>
             <div class="project-links">
               <a href="https://github.com/Kaba0808/Mario" target="_blank" rel="noopener noreferrer" class="project-link">
@@ -905,13 +983,13 @@
         <article class="project-card">
           <div class="project-card-header">
             <div class="project-category" data-i18n="projCat3">Mikrovezérlők · 2025–2026</div>
-            <h3 class="project-title" data-i18n="projTitle3">Mikrovezérlő Alkalmazástechnika Labor</h3>
-            <p class="project-desc" data-i18n="projDesc3">Port I/O, megszakításkezelés, timerek, kijelzőkezelés, A/D konverzió és kommunikációs feladatok — a 2025/26-os tanév őszi félévéből.</p>
+            <h3 class="project-title" data-i18n="projTitle3">Mikrovezérlők alkalmazástechnikája labor</h3>
+            <p class="project-desc" data-i18n="projDesc3">Portkezelés, megszakítások, időzítők, kijelzővezérlés, A/D átalakítás és soros kommunikáció – 2025/26 őszi félév.</p>
           </div>
           <div class="project-card-body">
             <div class="project-tech">
               <span class="tech-tag">C</span>
-              <span class="tech-tag">Mikrovezérlő</span>
+              <span class="tech-tag" data-i18n="tagMcu">Mikrovezérlő</span>
               <span class="tech-tag">Embedded</span>
             </div>
             <div class="project-links">
@@ -926,9 +1004,9 @@
         <!-- 13. Computer Graphics -->
         <article class="project-card">
           <div class="project-card-header">
-            <div class="project-category" data-i18n="projCat13">Számítógépes grafika · 2025-2026</div>
-            <h3 class="project-title" data-i18n="projTitle13">Számítógépes Grafika — 3D Erdei Jelenet</h3>
-            <p class="project-desc" data-i18n="projDesc13">3D erdei objektumok (fák, terep, égbolt) létrehozása HTML és Three.js könyvtár segítségével, WebStorm fejlesztői környezetben — 2025/26-os tanév őszi félév.</p>
+            <div class="project-category" data-i18n="projCat13">Számítógépes grafika · 2025–2026</div>
+            <h3 class="project-title" data-i18n="projTitle13">Számítógépes grafika – 3D erdei jelenet</h3>
+            <p class="project-desc" data-i18n="projDesc13">3D erdei jelenet (fák, terep, égbolt) Three.js-szel, WebStormban – 2025/26 őszi félév.</p>
           </div>
           <div class="project-card-body">
             <div class="project-tech">
@@ -936,7 +1014,7 @@
               <span class="tech-tag">HTML</span>
               <span class="tech-tag">JavaScript</span>
               <span class="tech-tag">WebStorm</span>
-              <span class="tech-tag">3D grafika</span>
+              <span class="tech-tag" data-i18n="tag3d">3D grafika</span>
             </div>
             <div class="project-links">
               <a href="https://github.com/Kaba0808/Computer-graphics-assignment" target="_blank" rel="noopener noreferrer" class="project-link">
@@ -955,8 +1033,8 @@
         <article class="project-card">
           <div class="project-card-header">
             <div class="project-category" data-i18n="projCat4">Robotika · 2025</div>
-            <h3 class="project-title" data-i18n="projTitle4">Hanoi Tornyai — ABB Ipari Robot</h3>
-            <p class="project-desc" data-i18n="projDesc4">ABB ipari robot programozása RAPID nyelven. A Hanoi-tornyok algoritmusa implementálva, mozgáspálya-tervezéssel RobotStudio szimulátorban.</p>
+            <h3 class="project-title" data-i18n="projTitle4">Hanoi tornyai – ABB ipari robot</h3>
+            <p class="project-desc" data-i18n="projDesc4">ABB ipari robot programozása RAPID nyelven: a Hanoi tornyai feladat megoldása, mozgáspálya-tervezés és szimuláció RobotStudióban.</p>
           </div>
           <div class="project-card-body">
             <div class="project-tech">
@@ -977,8 +1055,8 @@
         <article class="project-card">
           <div class="project-card-header">
             <div class="project-category" data-i18n="projCat5">Mobilalkalmazás · 2025</div>
-            <h3 class="project-title" data-i18n="projTitle5">Museum Ticket Buyer App</h3>
-            <p class="project-desc" data-i18n="projDesc5">Android jegyvásárló alkalmazás múzeumokhoz, Google API és Firebase integrációval. Material Design UI, szerepkör-alapú kezelés.</p>
+            <h3 class="project-title" data-i18n="projTitle5">Múzeumi jegyvásárló alkalmazás</h3>
+            <p class="project-desc" data-i18n="projDesc5">Androidos jegyvásárló alkalmazás múzeumokhoz Google API- és Firebase-integrációval, Material Design felülettel és szerepkör-alapú hozzáféréssel.</p>
           </div>
           <div class="project-card-body">
             <div class="project-tech">
@@ -1001,13 +1079,13 @@
         <article class="project-card">
           <div class="project-card-header">
             <div class="project-category" data-i18n="projCat6">Elektronika · 2024–2025</div>
-            <h3 class="project-title" data-i18n="projTitle6">Elektronika Labor Jegyzőkönyvek</h3>
-            <p class="project-desc" data-i18n="projDesc6">Kísérletek és gyakorlati feladatok dokumentációja az Elektronika labor kurzushoz — 2024/25-ös tanév őszi félév.</p>
+            <h3 class="project-title" data-i18n="projTitle6">Elektronika labor – jegyzőkönyvek</h3>
+            <p class="project-desc" data-i18n="projDesc6">Mérések és gyakorlati feladatok dokumentációja az Elektronika labor kurzushoz – 2024/25 őszi félév.</p>
           </div>
           <div class="project-card-body">
             <div class="project-tech">
-              <span class="tech-tag">Elektronika</span>
-              <span class="tech-tag">Dokumentáció</span>
+              <span class="tech-tag" data-i18n="tagElectronics">Elektronika</span>
+              <span class="tech-tag" data-i18n="tagDocs">Dokumentáció</span>
               <span class="tech-tag">LaTeX</span>
             </div>
             <div class="project-links">
@@ -1023,13 +1101,13 @@
         <article class="project-card">
           <div class="project-card-header">
             <div class="project-category" data-i18n="projCat7">Digitális technika · 2024–2025</div>
-            <h3 class="project-title" data-i18n="projTitle7">Digitális Labor Jegyzőkönyvek</h3>
-            <p class="project-desc" data-i18n="projDesc7">Kísérletek és gyakorlati munkák dokumentációja a Digitális labor kurzushoz — 2024/25-ös tanév tavaszi félév.</p>
+            <h3 class="project-title" data-i18n="projTitle7">Digitális labor – jegyzőkönyvek</h3>
+            <p class="project-desc" data-i18n="projDesc7">Mérések és gyakorlati feladatok dokumentációja a Digitális labor kurzushoz – 2024/25 tavaszi félév.</p>
           </div>
           <div class="project-card-body">
             <div class="project-tech">
-              <span class="tech-tag">Digitális technika</span>
-              <span class="tech-tag">Dokumentáció</span>
+              <span class="tech-tag" data-i18n="tagDigital">Digitális technika</span>
+              <span class="tech-tag" data-i18n="tagDocs">Dokumentáció</span>
             </div>
             <div class="project-links">
               <a href="https://github.com/Kaba0808/Digital-Laboratory-Reports" target="_blank" rel="noopener noreferrer" class="project-link">
@@ -1047,8 +1125,8 @@
         <article class="project-card">
           <div class="project-card-header">
             <div class="project-category" data-i18n="projCat8">Adatbázis · 2024</div>
-            <h3 class="project-title" data-i18n="projTitle8">Pályázatkezelő Rendszer</h3>
-            <p class="project-desc" data-i18n="projDesc8">3NF normalizált MySQL adatbázis kutatási pályázatok kezeléséhez. PHP backend automatikus státuszkövetéssel, dokumentumkezeléssel és szerepkör-alapú jogosultsággal (admin, témafelelős).</p>
+            <h3 class="project-title" data-i18n="projTitle8">Pályázatkezelő rendszer</h3>
+            <p class="project-desc" data-i18n="projDesc8">3NF-ben normalizált MySQL-adatbázis kutatási pályázatok kezelésére. PHP-háttérrendszer státuszkövetéssel, dokumentumkezeléssel és szerepkör-alapú jogosultságokkal (admin, témafelelős).</p>
           </div>
           <div class="project-card-body">
             <div class="project-tech">
@@ -1073,8 +1151,8 @@
         <article class="project-card">
           <div class="project-card-header">
             <div class="project-category" data-i18n="projCat9">Webfejlesztés · 2023–2024</div>
-            <h3 class="project-title" data-i18n="projTitle9">Online Lottó Webapplikáció</h3>
-            <p class="project-desc" data-i18n="projDesc9">Teljes körű webes alkalmazás lottójáték-funkcionalitással. Reszponzív HTML5/CSS3 frontend cross-browser kompatibilitással, PHP/MySQL backend integráció.</p>
+            <h3 class="project-title" data-i18n="projTitle9">Online lottó webalkalmazás</h3>
+            <p class="project-desc" data-i18n="projDesc9">Lottójáték webalkalmazásként: reszponzív HTML5/CSS3 felület, PHP- és MySQL-háttér.</p>
           </div>
           <div class="project-card-body">
             <div class="project-tech">
@@ -1102,18 +1180,44 @@
       <div class="section-header reveal">
         <div>
           <p class="section-eyebrow" data-i18n="skillsEyebrow">Tudás</p>
-          <h2 id="skills-heading" class="section-title" data-i18n="skillsHeading">Készségek & Eszközök</h2>
+          <h2 id="skills-heading" class="section-title" data-i18n="skillsHeading">Készségek és eszközök</h2>
         </div>
       </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-8);align-items:start" class="reveal">
-        <div class="skills-grid" style="grid-template-columns:1fr;gap:var(--space-4)">
+      <div class="skills-grid reveal" style="grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr))">
+          <div class="skill-group">
+            <div class="skill-group-title">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4"/></svg>
+              <span data-i18n="skillGroup6">Beágyazott rendszerek</span>
+            </div>
+            <div class="skill-items">
+              <span class="tag">STM32</span><span class="tag">FreeRTOS</span><span class="tag">Embedded C</span><span class="tag">I²C</span><span class="tag">UART</span><span class="tag">Modbus</span><span class="tag">ARM Cortex-M</span>
+            </div>
+          </div>
           <div class="skill-group">
             <div class="skill-group-title">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-              <span data-i18n="skillGroup1">Programozási Nyelvek</span>
+              <span data-i18n="skillGroup1">Programozási nyelvek</span>
             </div>
             <div class="skill-items">
-              <span class="tag">C</span><span class="tag">Java</span><span class="tag">Python</span>
+              <span class="tag">C</span><span class="tag">Java</span><span class="tag">Python</span><span class="tag">JavaScript</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group-title">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><path d="M7 6.8l3.3 4.2M7 17.2l3.3-4.2M14 12h3"/></svg>
+              <span data-i18n="skillGroup8">Gépi tanulás és beszédfeldolgozás</span>
+            </div>
+            <div class="skill-items">
+              <span class="tag">PyTorch</span><span class="tag">Hugging Face Transformers</span><span class="tag">Whisper</span><span class="tag">huBERT</span><span class="tag">scikit-learn</span><span class="tag">Kaggle</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group-title">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+              <span data-i18n="skillGroup4">Automatizálás és robotika</span>
+            </div>
+            <div class="skill-items">
+              <span class="tag">PLC</span><span class="tag">SCADA</span><span class="tag">CX-One</span><span class="tag">Balluff</span><span class="tag">ABB RobotStudio</span><span class="tag">RAPID</span>
             </div>
           </div>
           <div class="skill-group">
@@ -1136,60 +1240,22 @@
           </div>
           <div class="skill-group">
             <div class="skill-group-title">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
-              <span data-i18n="skillGroup4">Robotika</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+              <span data-i18n="skillGroup5">Eszközök és platformok</span>
             </div>
             <div class="skill-items">
-              <span class="tag">ABB Robot</span><span class="tag">RobotStudio</span><span class="tag">RAPID</span>
+              <span class="tag">STM32CubeIDE</span><span class="tag">Git</span><span class="tag">MATLAB</span><span class="tag">Simulink</span><span class="tag">Jupyter</span><span class="tag">LaTeX</span><span class="tag">Android Studio</span>
             </div>
           </div>
           <div class="skill-group">
             <div class="skill-group-title">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
-              <span data-i18n="skillGroup5">Eszközök & Platformok</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
+              <span data-i18n="skillGroup7">Nyelvek</span>
             </div>
             <div class="skill-items">
-              <span class="tag">MATLAB</span><span class="tag">Simulink</span><span class="tag">Git</span><span class="tag">LaTeX</span><span class="tag">Android Studio</span><span class="tag">CX ONE</span><span class="tag">Balluff</span>
+              <span class="tag" data-i18n="langHu">Magyar – anyanyelv</span><span class="tag" data-i18n="langEn">Angol – B2</span>
             </div>
           </div>
-        </div>
-        <div>
-          <div style="font-size:var(--text-sm);font-weight:700;margin-bottom:var(--space-5);color:var(--color-text)" data-i18n="skillLevelsTitle">Készségszintek</div>
-          <div class="skill-bars">
-            <div class="skill-bar-item">
-              <div class="skill-bar-header"><span class="skill-bar-name">C</span><span class="skill-bar-level" data-i18n="lvlIntermediate">Középszint</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="0.58" style="--bar-target:58%"></div></div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-bar-header"><span class="skill-bar-name">Java</span><span class="skill-bar-level" data-i18n="lvlIntermediate">Középszint</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="0.67" style="--bar-target:67%"></div></div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-bar-header"><span class="skill-bar-name">Python</span><span class="skill-bar-level" data-i18n="lvlIntermediate">Középszint</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="0.75" style="--bar-target:75%"></div></div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-bar-header"><span class="skill-bar-name">MySQL</span><span class="skill-bar-level" data-i18n="lvlIntermediate">Középszint</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="0.63" style="--bar-target:63%"></div></div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-bar-header"><span class="skill-bar-name">MATLAB / Simulink</span><span class="skill-bar-level" data-i18n="lvlIntermediate">Középszint</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="0.77" style="--bar-target:77%"></div></div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-bar-header"><span class="skill-bar-name">Webfejlesztés (HTML/CSS/PHP)</span><span class="skill-bar-level" data-i18n="lvlIntermediate">Középszint</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="0.63" style="--bar-target:63%"></div></div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-bar-header"><span class="skill-bar-name">ABB Robot / RAPID</span><span class="skill-bar-level" data-i18n="lvlBeginner">Alapszint</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="0.6" style="--bar-target:60%"></div></div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-bar-header"><span class="skill-bar-name">CX ONE</span><span class="skill-bar-level" data-i18n="lvlBeginner">Alapszint</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="0.4" style="--bar-target:40%"></div></div>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
 
@@ -1205,7 +1271,7 @@
       </div>
       <div class="contact-grid reveal">
         <div>
-          <p class="contact-blurb" data-i18n="contactBlurb">Nyitott vagyok új lehetőségekre, együttműködésre és szakmai diskurzusra. Ha kérdésed, ötleted vagy ajánlatod van, keress bátran!</p>
+          <p class="contact-blurb" data-i18n="contactBlurb">Beágyazott szoftverfejlesztői vagy ipari automatizálási pályakezdő pozíciót keresek. Ha van ilyen lehetőséged, vagy kérdésed van valamelyik projektemmel kapcsolatban, írj nyugodtan.</p>
           <div class="contact-links">
             <a href="mailto:krszbarna@gmail.com" class="contact-link">
               <svg class="contact-link-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
@@ -1249,19 +1315,19 @@
             <input class="form-input" type="text" id="name" data-i18n-ph="formPhName" name="name" placeholder="Pl. Kiss Anna" required autocomplete="name">
           </div>
           <div class="form-group">
-            <label class="form-label" for="email" data-i18n="formLabelEmail">Email-cím</label>
+            <label class="form-label" for="email" data-i18n="formLabelEmail">E-mail-cím</label>
             <input class="form-input" type="email" id="email" data-i18n-ph="formPhEmail" name="email" placeholder="anna@example.com" required autocomplete="email">
           </div>
           <div class="form-group">
             <label class="form-label" for="message" data-i18n="formLabelMsg">Üzenet</label>
-            <textarea class="form-textarea" id="message" data-i18n-ph="formPhMsg" name="message" placeholder="Üdvözlöm! Érdeklődnék..." required></textarea>
+            <textarea class="form-textarea" id="message" data-i18n-ph="formPhMsg" name="message" placeholder="Szia Barna! Azért írok, mert..." required></textarea>
           </div>
           <button type="submit" class="form-submit" id="submit-btn">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
             <span data-i18n="submitBtn">Üzenet küldése</span>
           </button>
-          <div id="form-success" class="form-msg success">✓ Köszönöm! Az üzeneted elküldve, hamarosan visszajelzek.</div>
-          <div id="form-error" class="form-msg error">✗ Hiba történt. Kérlek próbáld újra, vagy írj közvetlenül emailen.</div>
+          <div id="form-success" class="form-msg success" data-i18n="formSuccess">✓ Köszönöm, megkaptam az üzeneted! Hamarosan válaszolok.</div>
+          <div id="form-error" class="form-msg error" data-i18n="formError">✗ Valami hiba történt. Próbáld újra, vagy írj e-mailt.</div>
         </form>
       </div>
     </section>
@@ -1269,7 +1335,7 @@
 
   <footer>
     <div class="footer-inner">
-      <p class="footer-copy" data-i18n="footerCopy">© 2026 Kárász Barna · Szeged, Magyarország</p>
+      <p class="footer-copy" data-i18n="footerCopy">© 2026 Kárász Barna · Szeged</p>
       <nav class="footer-links" aria-label="Lábléc navigáció">
         <a href="#about" data-i18n="navAbout2">Rólam</a>
         <a href="#projects" data-i18n="navProjects2">Projektek</a>
@@ -1330,7 +1396,9 @@
       successEl.style.display = 'none';
       errorEl.style.display = 'none';
       btn.disabled = true;
-      btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Küldés...';
+      const originalBtn = btn.innerHTML;
+      const sendingTxt = document.documentElement.lang === 'en' ? 'Sending...' : 'Küldés...';
+      btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> ' + sendingTxt;
 
       const formData = new FormData(this);
       const object = Object.fromEntries(formData);
@@ -1353,7 +1421,7 @@
         errorEl.style.display = 'block';
       } finally {
         btn.disabled = false;
-        btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> Üzenet küldése';
+        btn.innerHTML = originalBtn;
       }
     });
   </script>
@@ -1384,240 +1452,306 @@
     hu: {
       navLogo: "Portfólió",
       cvBtn: "CV letöltése",
-      navAbout: "Rólam", 
+      navAbout: "Rólam",
       navAbout2: "Rólam",
-      navExp: "Tapasztalat", 
+      navExp: "Tapasztalat",
+      navAwards: "Díjak",
       navEdu: "Tanulmányok",
-      navProjects: "Projektek", 
+      navProjects: "Projektek",
       navProjects2: "Projektek",
-      navSkills: "Készségek", 
+      navSkills: "Készségek",
       navSkills2: "Készségek",
-      navContact: "Kapcsolat", 
+      navContact: "Kapcsolat",
       navContact2: "Kapcsolat",
       heroEyebrow: "Pályakezdő mérnökinformatikus · SZTE",
-      heroSub: "Kíváncsi és problémamegoldó szemléletű fejlesztő, aki rendszerekben gondolkodik és praktikus megoldásokra törekszik.",
-      heroCta1: "Projektek megtekintése", 
+      skipLink: "Ugrás a tartalomhoz",
+      heroSub: "Beágyazott rendszerekkel és ipari automatizálással foglalkozom: STM32, FreeRTOS, PLC és robotprogramozás.",
+      heroCta1: "Projektek megtekintése",
       heroCta2: "Kapcsolatfelvétel",
-      heroBadgeTitle: "3. éves hallgató",
+      heroBadgeTitle: "4. éves hallgató",
       heroBadgeTitle2: "Pályakezdő mérnökinformatikus",
       heroBadgeSub: "Szegedi Tudományegyetem",
       floatingBadge: "Elérhetőség",
       aboutEyebrow: "Rólam",
-      aboutHeading: "<span class=\"highlight-bar\">Rendszerekben</span><br>gondolkodó.",
-      aboutP1: "Harmadéves mérnökinformatikus hallgató vagyok a Szegedi Tudományegyetemen, kíváncsi és problémamegoldó szemlélettel. Szeretek rendszerekben gondolkodni, új ismereteket elsajátítani, és kreatív megoldásokat találni a felmerülő kihívásokra.",
-      aboutP2: "Mindig a működő, praktikus megoldásokra törekszem. Tapasztalatom van ipari robotprogramozásban (ABB/RAPID), mobilalkalmazás-fejlesztésben (Android), adatbázis-kezelésben (MySQL/PHP) és MATLAB alapú jelfeldolgozásban egyaránt.",
-      aboutP3: "Emellett szervező és koordinációs tapasztalattal rendelkezem az Ozora Fesztiválon és a Móra Szakkollégium interdiszciplináris konferenciáján keresztül.",
-      statLabel1: "Évfolyam, SZTE", 
-      statLabel2: "Projektek",
-      statLabel3: "Technológia", 
+      aboutHeading: "<span class=\"highlight-bar\">Hardverközeli</span><br>fejlesztés.",
+      aboutP1: "Negyedéves mérnökinformatikus hallgató vagyok a Szegedi Tudományegyetemen. Leginkább a beágyazott rendszerek és az ipari automatizálás érdekelnek, és szeretem, ha a kódom egy valódi eszközön fut.",
+      aboutP2: "2026 júliusa és októbere között az Optin Kft.-nél voltam szakmai gyakorlaton, ahol egy időjárás-állomás STM32-alapú szoftverén dolgoztam FreeRTOS alatt. Szakdolgozatomban az AES, a SPECK, a LEA és az Ascon futásidejét, kódméretét és veremigényét mértem ARM Cortex-M4 mikrovezérlőn, saját mérőprogrammal.",
+      aboutP3: "Az egyetemen ABB ipari robotot és PLC-ket programoztam, emellett Android-, adatbázis- és webes projekteken dolgoztam. A K&H STEM 2026 pályázatra magyar nyelvű csalóhívásokat felismerő prototípust készítettem, és 2026-ban csapatommal megnyertük a UniTech Simulation Competitiont. A Móra Szakkollégium interdiszciplináris konferenciájának szervezésében is részt veszek.",
+      statLabel1: "Évfolyam, SZTE",
+      statLabel2: "Projekt",
+      statLabel3: "hely, UniTech 2026",
       statLabel4: "Munkatapasztalat",
-      expEyebrow: "Tapasztalat", 
+      expEyebrow: "Tapasztalat",
       expHeading: "Munkatapasztalat",
-      expRole1: "Interdiszciplináris Konferencia Szervező", 
-      expOrg1: "Móra Szakkollégium",
-      expDesc1: "Konferencia szervezése és résztvevők koordinálása.",
-      expRole2: "IT Koordinátor és Support", 
-      expOrg2: "Ozora Fesztivál",
-      expDesc2: "Külföldi fesztiválozók segítése és koordinálása a regisztrációs folyamatok során.",
-      expRole3: "Fejlesztő mérnök",
+      expRole3: "Fejlesztőmérnök – szakmai gyakorlat",
       expOrg3: "Optin Kft.",
-      expPresent: "jelen",
-      expDesc3: "STM32 alapú beágyazott szoftver fejlesztése meteorológiai állomás projekten, FreeRTOS, szenzorintegráció, Modbus, I2C és UART kommunikáció, valamint energiahatékony működés és funkcionális tesztelés.",       
-      eduEyebrow: "Tanulmányok", 
-      eduHeading: "Oktatás & Képzés",
-      eduDeg1: "Mérnökinformatikus BSc.", 
-      eduSchool1: "Szegedi Tudományegyetem",
-      eduMeta1: "Szeged · 2023 – folyamatban (2027 tervezett végzés)",
-      eduDeg2: "Érettségi — Emelt szintű Matematika, Fizika fakultáció",
+      expMeta3: "2026. 07. – 2026. 10.",
+      expDesc3: "Időjárás-állomás beágyazott szoftverén dolgoztam STM32 mikrovezérlőn, FreeRTOS alatt, C nyelven. Szenzorokat illesztettem I²C- és UART-kapcsolaton, az adatok Modbus protokollon mentek tovább. Foglalkoztam az alacsony fogyasztású működéssel és a funkcionális teszteléssel is.",
+      expRole1: "Konferenciaszervező",
+      expOrg1: "Móra Szakkollégium",
+      expDesc1: "A szakkollégium interdiszciplináris konferenciájának szervezése, a résztvevők koordinálása.",
+      expRole2: "IT-koordinátor és support",
+      expOrg2: "Ozora Fesztivál",
+      expDesc2: "Külföldi látogatók segítése és koordinálása a regisztráció során.",
+      awardsEyebrow: "Eredmények",
+      awardsHeading: "Díjak és versenyek",
+      awardRole1: "UniTech Simulation Competition 2026 – 1. helyezés",
+      awardOrg1: "EcoSim Kft. · DanGer Barons csapat",
+      awardMeta1: "2026. november",
+      awardDesc1: "Üzleti szimulációs csapatverseny, amelyben egy gyártó vállalatot kellett irányítani négy döntési perióduson át. Kb. 100 csapat közül a selejtezőn és az elődöntőn át jutottunk a döntőbe, ahol első helyen végeztünk. A döntésekhez saját, böngészőben futó döntéstámogató eszközt készítettünk.",
+      eduEyebrow: "Tanulmányok",
+      eduHeading: "Oktatás és képzés",
+      eduDeg1: "Mérnökinformatikus BSc",
+      eduSchool1: "Szegedi Tudományegyetem, Természettudományi és Informatikai Kar",
+      eduMeta1: "Szeged · 2023 – (várható végzés: 2027)",
+      eduDeg3: "Szakdolgozat: Lightweight kriptográfiai algoritmusok teljesítményelemzése erőforrás-korlátozott rendszerekre",
+      eduSchool3: "Számítástudomány Alapjai Tanszék · témavezető: Dr. Békési József",
+      eduMeta3: "2026 · AES, SPECK, LEA, Ascon · STM32L432KC (ARM Cortex-M4)",
+      eduDeg2: "Érettségi — emelt szintű matematika, fizika fakultáció",
       eduSchool2: "Ciszterci Rend Nagy Lajos Gimnáziuma és Kollégiuma",
-      eduMeta2: "2019 – 2023 · Emelt óraszámú Informatika-Matematika osztály",
+      eduMeta2: "2019 – 2023 · emelt óraszámú informatika–matematika osztály",
       courseTitle: "Releváns tantárgyak",
-      courses: ["Programozás (C, Java)", "Adatbázisok", "Mobilalkalmazás-fejlesztés", "Mikrovezérlők alkalmazástechnikája labor (C)", "Szoftverfejlesztési folyamatok", "Irányítástechnika", "PLC és SCADA rendszerek", "Ipari hálózatok", "Intelligens rendszerek"],
-      projEyebrow: "Projektek · Időrendben", 
+      courses: ["Programozás (C, Java)", "Mikrovezérlők alkalmazástechnikája labor (C)", "Irányítástechnika", "PLC- és SCADA-rendszerek", "Ipari hálózatok", "Mérés és adatgyűjtés", "Intelligens rendszerek", "Adatbázisok", "Mobilalkalmazás-fejlesztés", "Szoftverfejlesztési folyamatok"],
+      projEyebrow: "Projektek · Időrendben",
       projHeading: "Projektek",
-      allRepos: "Összes repo",
-      projCat1: "Szoftverfejlesztés · 2026", 
+      allRepos: "Összes repó",
+      projCat1: "Szoftverfejlesztés · 2026",
       projCat2: "Szoftverfejlesztés · 2025–2026",
-      projCat3: "Mikrovezérlők · 2025–2026", 
+      projCat3: "Mikrovezérlők · 2025–2026",
       projCat4: "Robotika · 2025",
-      projCat5: "Mobilalkalmazás · 2025", 
+      projCat5: "Mobilalkalmazás · 2025",
       projCat6: "Elektronika · 2024–2025",
-      projCat7: "Digitális technika · 2024–2025", 
+      projCat7: "Digitális technika · 2024–2025",
       projCat8: "Adatbázis · 2024",
       projCat9: "Webfejlesztés · 2023–2024",
-      projCat10: "Méréstechnika · 2026", 
-      projCat11: "PLC & SCADA · 2026", 
-      projCat12: "Intelligens rendszerek · 2025-2026",
-      projCat13: "Számítógépes grafika · 2025-2026",
+      projCat10: "Méréstechnika · 2026",
+      projCat11: "PLC és SCADA · 2026",
+      projCat12: "Intelligens rendszerek · 2025–2026",
+      projCat13: "Számítógépes grafika · 2025–2026",
       projCat14: "Szakmai gyakorlat · Beágyazott rendszerek · 2026",
-      projTitle1: "Legyen Ön is Milliomos — Szoftverfejlesztési Projekt",
-      projTitle2: "Mario — Java Játék",
-      projTitle3: "Mikrovezérlő Alkalmazástechnika Labor",
-      projTitle4: "Hanoi Tornyai — ABB Ipari Robot",
-      projTitle5: "Museum Ticket Buyer App",
-      projTitle6: "Elektronika Labor Jegyzőkönyvek",
-      projTitle7: "Digitális Labor Jegyzőkönyvek",
-      projTitle8: "Pályázatkezelő Rendszer",
-      projTitle9: "Online Lottó Webapplikáció",
-      projTitle10: "Mérés és Adatgyűjtés Labor Jegyzőkönyvek",
-      projTitle11: "PLC és SCADA Rendszerek",
-      projTitle12: "Intelligens Rendszerek Labor",
-      projTitle13: "Számítógépes Grafika — 3D Erdei Jelenet",
-      projTitle14: "STM32 alapú beágyazott rendszer fejlesztése",
-      projDesc1: "Kvíz-játék Python-ban a \"Legyen Ön is Milliomos\" formátumban. Megvalósított feature-ök: válaszlehetőségek véletlenszerű keverése dinamikus helyesség-ellenőrzéssel, igaz/hamis kérdéstípus kezelése és 25+ saját kérdés adatbázisa.",
-      projDesc2: "Mario-ihletett Java játékprojekt. Platformer játékmechanikák implementálása object-oriented elvekkel, mozgás, ütközésvizsgálat és játéklogika fejlesztése.",
-      projDesc3: "Port I/O, megszakításkezelés, timerek, kijelzőkezelés, A/D konverzió és kommunikációs feladatok — a 2025/26-os tanév őszi félévéből.",
-      projDesc4: "ABB ipari robot programozása RAPID nyelven. A Hanoi-tornyok algoritmusa implementálva, mozgáspálya-tervezéssel RobotStudio szimulátorban.",
-      projDesc5: "Android jegyvásárló alkalmazás múzeumokhoz, Google API és Firebase integrációval. Anyagszerű felhasználói felület, szerepkör-alapú kezelés.",
-      projDesc6: "Kísérletek és gyakorlati feladatok dokumentációja az Elektronika labor kurzushoz — 2024/25-ös tanév őszi félév.",
-      projDesc7: "Kísérletek és gyakorlati munkák dokumentációja a Digitális labor kurzushoz — 2024/25-ös tanév tavaszi félév.",
-      projDesc8: "3NF normalizált MySQL adatbázis kutatási pályázatok kezeléséhez. PHP backend automatikus státuszkövetéssel, dokumentumkezeléssel és szerepkör-alapú jogosultsággal (admin, témafelelős).",
-      projDesc9: "Teljes körű webes alkalmazás lottójáték-funkcionalitással. Reszponzív HTML5/CSS3 frontend cross-browser kompatibilitással, PHP/MySQL backend integráció.",
-      projDesc10: "Jupyter Notebook alapú mérési feladatok és dokumentáció a Mérés és Adatgyűjtés labor kurzushoz — 2025/26-os tanév tavaszi félév.",
-      projDesc11: "Feladatok és dokumentáció a PLC és SCADA rendszerek kurzushoz — 2025/26-os tanév tavaszi félév. Ipari automatizálási folyamatok programozása és szimulációja.",
-      projDesc12: "Labor feladatok és dokumentáció az Intelligens Rendszerek kurzushoz — 2025/26-os tanév őszi félév.",
-      projDesc13: "3D erdei objektumok (fák, terep, égbolt) létrehozása HTML és Three.js könyvtár segítségével, WebStorm fejlesztői környezetben — 2025/26-os tanév őszi félév.",
-      projDesc14: "Szakmai gyakorlat az Optin Informatikai és Szolgáltató Kft.-nél, meteorológiai állomás beágyazott szoftverének fejlesztésében. STM32 mikrokontrollerek és FreeRTOS használata, szenzorok hardverközeli integrációja, Modbus, I2C és UART kommunikáció, valamint energiahatékony működés és funkcionális tesztelés.",
-      skillsEyebrow: "Tudás", 
-      skillsHeading: "Készségek & Eszközök",
-      skillLevelsTitle: "Készségszintek",
-      lvlIntermediate: "Középszint", 
-      lvlBeginner: "Alapszint",
-      skillGroup1: "Programozási Nyelvek", 
+      projCat15: "Szakdolgozat · Beágyazott rendszerek · 2026",
+      projCat16: "K&H STEM pályamű · Gépi tanulás · 2026",
+      projTitle16: "NORMA – csalóhívás-felismerés magyar nyelvű hívásokban",
+      projDesc16: "Valós idejű, magyarázható csalóhívás-felismerő prototípus a K&H STEM 2026 pályázatra. A hívás Whisperrel készült átiratából finomhangolt huBERT-modellek ismerik fel, milyen szerepben lép fel a hívó és mit kér. Egy szerep–kérés normamátrix dönti el, szokatlan-e a kérés, és a riasztás indoklást is ad (pl. „a hívó banknak mondja magát, és SMS-kódot kér”). Szintetikus teszthalmazokon kb. 0,97-es, 24 valódi hívásfelvételen 0,91-es AUC.",
+      projTitle1: "Legyen Ön is milliomos – kvízjáték",
+      projTitle2: "Mario – Java-játék",
+      projTitle3: "Mikrovezérlők alkalmazástechnikája labor",
+      projTitle4: "Hanoi tornyai – ABB ipari robot",
+      projTitle5: "Múzeumi jegyvásárló alkalmazás",
+      projTitle6: "Elektronika labor – jegyzőkönyvek",
+      projTitle7: "Digitális labor – jegyzőkönyvek",
+      projTitle8: "Pályázatkezelő rendszer",
+      projTitle9: "Online lottó webalkalmazás",
+      projTitle10: "Mérés és adatgyűjtés labor – jegyzőkönyvek",
+      projTitle11: "PLC- és SCADA-rendszerek",
+      projTitle12: "Intelligens rendszerek labor",
+      projTitle13: "Számítógépes grafika – 3D erdei jelenet",
+      projTitle14: "STM32-alapú beágyazott rendszer fejlesztése",
+      projTitle15: "Lightweight kriptográfia mérése STM32-n",
+      projDesc1: "Kvízjáték Pythonban a „Legyen Ön is milliomos” mintájára: a válaszok véletlenszerű keverése, helyességellenőrzés, igaz/hamis kérdések és több mint 25 saját kérdés.",
+      projDesc2: "Mario ihlette platformjáték Javában: objektumorientált felépítés, mozgás, ütközésvizsgálat és játéklogika.",
+      projDesc3: "Portkezelés, megszakítások, időzítők, kijelzővezérlés, A/D átalakítás és soros kommunikáció – 2025/26 őszi félév.",
+      projDesc4: "ABB ipari robot programozása RAPID nyelven: a Hanoi tornyai feladat megoldása, mozgáspálya-tervezés és szimuláció RobotStudióban.",
+      projDesc5: "Androidos jegyvásárló alkalmazás múzeumokhoz Google API- és Firebase-integrációval, Material Design felülettel és szerepkör-alapú hozzáféréssel.",
+      projDesc6: "Mérések és gyakorlati feladatok dokumentációja az Elektronika labor kurzushoz – 2024/25 őszi félév.",
+      projDesc7: "Mérések és gyakorlati feladatok dokumentációja a Digitális labor kurzushoz – 2024/25 tavaszi félév.",
+      projDesc8: "3NF-ben normalizált MySQL-adatbázis kutatási pályázatok kezelésére. PHP-háttérrendszer státuszkövetéssel, dokumentumkezeléssel és szerepkör-alapú jogosultságokkal (admin, témafelelős).",
+      projDesc9: "Lottójáték webalkalmazásként: reszponzív HTML5/CSS3 felület, PHP- és MySQL-háttér.",
+      projDesc10: "Mérési feladatok és dokumentáció Jupyter Notebookban a Mérés és adatgyűjtés labor kurzushoz – 2025/26 tavaszi félév.",
+      projDesc11: "Feladatok és dokumentáció a PLC- és SCADA-rendszerek kurzushoz: ipari automatizálási folyamatok programozása és szimulációja – 2025/26 tavaszi félév.",
+      projDesc12: "Laborfeladatok és dokumentáció az Intelligens rendszerek kurzushoz – 2025/26 őszi félév.",
+      projDesc13: "3D erdei jelenet (fák, terep, égbolt) Three.js-szel, WebStormban – 2025/26 őszi félév.",
+      projDesc14: "Szakmai gyakorlat az Optin Informatikai és Szolgáltató Kft.-nél: egy időjárás-állomás beágyazott szoftverének fejlesztése STM32 mikrovezérlőn, FreeRTOS alatt. Szenzorillesztés I²C- és UART-kapcsolaton, Modbus-kommunikáció, alacsony fogyasztású működés és funkcionális tesztelés.",
+      projDesc15: "Az AES-128, a SPECK 128/128, a LEA-128 és az Ascon-AEAD128 összehasonlítása STM32L432KC mikrovezérlőn, hat fordítói optimalizációs szinten. Saját C-mérőprogram (ciklusszámlálás a DWT-egységgel, önellenőrzés hivatalos tesztvektorokkal), Python-kiértékelés a kódméretre és a veremigényre.",
+      tagSwProc: "Szoftverfejlesztési folyamatok",
+      tagGameDev: "Játékfejlesztés",
+      tagMcu: "Mikrovezérlő",
+      tagDaq: "Adatgyűjtés",
+      tagAutomation: "Automatizálás",
+      tagIntSys: "Intelligens rendszerek",
+      tag3d: "3D grafika",
+      tagElectronics: "Elektronika",
+      tagDocs: "Dokumentáció",
+      tagDigital: "Digitális technika",
+      tagCrypto: "Kriptográfia",
+      skillsEyebrow: "Tudás",
+      skillsHeading: "Készségek és eszközök",
+      skillGroup6: "Beágyazott rendszerek",
+      skillGroup8: "Gépi tanulás és beszédfeldolgozás",
+      skillGroup1: "Programozási nyelvek",
+      skillGroup4: "Automatizálás és robotika",
       skillGroup2: "Adatbázis-kezelés",
-      skillGroup3: "Webfejlesztés", 
-      skillGroup4: "Robotika",
-      skillGroup5: "Eszközök & Platformok",
+      skillGroup3: "Webfejlesztés",
+      skillGroup5: "Eszközök és platformok",
+      skillGroup7: "Nyelvek",
+      langHu: "Magyar – anyanyelv",
+      langEn: "Angol – B2",
       contactEyebrow: "Kapcsolat",
-       contactHeading: "Írj nekem!",
-      contactBlurb: "Nyitott vagyok új lehetőségekre, együttműködésre és szakmai diskurzusra. Ha kérdésed, ötleted vagy ajánlatod van, keress bátran!",
-      formLabelName: "Neved", 
+      contactHeading: "Írj nekem!",
+      contactBlurb: "Beágyazott szoftverfejlesztői vagy ipari automatizálási pályakezdő pozíciót keresek. Ha van ilyen lehetőséged, vagy kérdésed van valamelyik projektemmel kapcsolatban, írj nyugodtan.",
+      formLabelName: "Neved",
       formPhName: "Pl. Kiss Anna",
-      formLabelEmail: "Email-cím", 
+      formLabelEmail: "E-mail-cím",
       formPhEmail: "anna@example.com",
-      formLabelMsg: "Üzenet", 
-      formPhMsg: "Üdvözlöm! Érdeklődnék...",
+      formLabelMsg: "Üzenet",
+      formPhMsg: "Szia Barna! Azért írok, mert...",
       submitBtn: "Üzenet küldése",
+      sending: "Küldés...",
+      formSuccess: "✓ Köszönöm, megkaptam az üzeneted! Hamarosan válaszolok.",
+      formError: "✗ Valami hiba történt. Próbáld újra, vagy írj e-mailt.",
       phoneLabel: "Telefon",
-      footerCopy: "© 2026 Kárász Barna · Szeged, Magyarország"
+      footerCopy: "© 2026 Kárász Barna · Szeged"
     },
     en: {
       navLogo: "Portfolio",
       cvBtn: "Download CV",
-      navAbout: "About", 
+      navAbout: "About",
       navAbout2: "About",
-      navExp: "Experience", 
+      navExp: "Experience",
+      navAwards: "Awards",
       navEdu: "Education",
-      navProjects: "Projects", 
+      navProjects: "Projects",
       navProjects2: "Projects",
-      navSkills: "Skills", 
+      navSkills: "Skills",
       navSkills2: "Skills",
-      navContact: "Contact", 
+      navContact: "Contact",
       navContact2: "Contact",
-      heroEyebrow: "Junior Engineer · University of Szeged",
-      heroSub: "A curious, systems-thinking developer with a passion for solving real-world problems through clean, practical solutions.",
-      heroCta1: "View Projects", 
-      heroCta2: "Get in Touch",
-      heroBadgeTitle: "3rd-year Student",
-      heroBadgeTitle2: "Junior Engineer",
+      heroEyebrow: "Computer Science Engineering student · University of Szeged",
+      skipLink: "Skip to content",
+      heroSub: "I work on embedded systems and industrial automation: STM32, FreeRTOS, PLCs and robot programming.",
+      heroCta1: "View projects",
+      heroCta2: "Get in touch",
+      heroBadgeTitle: "4th-year student",
+      heroBadgeTitle2: "Junior engineer",
       heroBadgeSub: "University of Szeged",
-      floatingBadge: "Get in Touch",
-      aboutEyebrow: "About Me",
-      aboutHeading: "<span class=\"highlight-bar\">Systems</span><br>thinker.",
-      aboutP1: "I am a third-year Computer Engineering student at the University of Szeged — curious, driven, and always looking for elegant solutions to complex problems. I enjoy thinking in systems, picking up new skills quickly, and building things that actually work.",
-      aboutP2: "My hands-on experience spans industrial robot programming (ABB/RAPID), Android mobile development, database-driven web applications (MySQL/PHP), and MATLAB-based signal processing.",
-      aboutP3: "Beyond engineering, I have event organisation and IT coordination experience through the Ozora Festival and an interdisciplinary conference at Móra College.",
-      statLabel1: "Year, UoS", 
+      floatingBadge: "Get in touch",
+      aboutEyebrow: "About me",
+      aboutHeading: "<span class=\"highlight-bar\">Close to</span><br>the hardware.",
+      aboutP1: "I am a fourth-year Computer Science Engineering student at the University of Szeged. I am most interested in embedded systems and industrial automation, and I like it when my code runs on real hardware.",
+      aboutP2: "From July to October 2026 I was an intern at Optin Kft., working on the STM32-based software of a weather station under FreeRTOS. In my thesis I measured the execution time, code size and stack usage of AES, SPECK, LEA and Ascon on an ARM Cortex-M4 microcontroller, using my own benchmark firmware.",
+      aboutP3: "At university I programmed an ABB industrial robot and PLCs, and worked on Android, database and web projects. For the K&H STEM 2026 competition I built a prototype that detects scam calls in Hungarian, and in 2026 my team won the UniTech Simulation Competition. I also help organise the interdisciplinary conference of the Móra College for Advanced Studies.",
+      statLabel1: "Year, Univ. of Szeged",
       statLabel2: "Projects",
-      statLabel3: "Technologies", 
-      statLabel4: "Work Experience",
-      expEyebrow: "Experience", 
-      expHeading: "Work Experience",
-      expRole1: "Interdisciplinary Conference Organiser", 
-      expOrg1: "Móra College",
-      expDesc1: "Organised and coordinated an interdisciplinary academic conference, managing participants and logistics.",
-      expRole2: "IT Coordinator & Support", 
-      expOrg2: "Ozora Festival",
-      expDesc2: "Assisted and coordinated international festival attendees throughout registration and on-site IT support processes.",
-      expRole3: "Development Engineer",
+      statLabel3: "place, UniTech 2026",
+      statLabel4: "Work experience",
+      expEyebrow: "Experience",
+      expHeading: "Work experience",
+      expRole3: "Developer Engineer – Internship",
       expOrg3: "Optin Kft.",
-      expPresent: "present",
-      expDesc3: "Embedded software development for a meteorological station project using STM32 and FreeRTOS, including sensor integration, Modbus, I2C and UART communication, energy-efficient operation, and functional testing.",
-      eduEyebrow: "Education", 
-      eduHeading: "Education & Training",
-      eduDeg1: "BSc. Computer Engineering", 
-      eduSchool1: "University of Szeged",
-      eduMeta1: "Szeged · 2023 – present (expected graduation 2027)",
-      eduDeg2: "High School Graduation Exam — Advanced Mathematics",
-      eduSchool2: "Nagy Lajos Grammar School of the Cistercian Order",
-      eduMeta2: "2019 – 2023 · Advanced Computer Science & Mathematics stream",
-      courseTitle: "Relevant Coursework",
-      courses: ["Programming (C, Java)", "Databases", "Mobile Application Development", "Microcontroller Application Technology Lab (C)", "Fundamentals of Software Development", "Control Engineering", "PLC & SCADA Systems", "Industrial Networks", "Intelligent Systems"],
-      projEyebrow: "Projects · Chronological", 
+      expMeta3: "Jul 2026 – Oct 2026",
+      expDesc3: "Worked on the embedded software of a weather station on an STM32 microcontroller, in C under FreeRTOS. Interfaced sensors over I²C and UART, with data sent on over Modbus. Also worked on low-power operation and functional testing.",
+      expRole1: "Conference organiser",
+      expOrg1: "Móra College for Advanced Studies",
+      expDesc1: "Organising the college's interdisciplinary conference and coordinating participants.",
+      expRole2: "IT coordinator and support",
+      expOrg2: "Ozora Festival",
+      expDesc2: "Helping and coordinating international visitors during registration.",
+      awardsEyebrow: "Achievements",
+      awardsHeading: "Awards and competitions",
+      awardRole1: "UniTech Simulation Competition 2026 – 1st place",
+      awardOrg1: "EcoSim Kft. · Team DanGer Barons",
+      awardMeta1: "November 2026",
+      awardDesc1: "A team business simulation competition: running a manufacturing company over four decision periods. Out of about 100 teams we advanced through the qualifier and the semi-final to the final, where we finished first. We built our own browser-based decision support tool for our decisions.",
+      eduEyebrow: "Education",
+      eduHeading: "Education and training",
+      eduDeg1: "BSc in Computer Science Engineering",
+      eduSchool1: "University of Szeged, Faculty of Science and Informatics",
+      eduMeta1: "Szeged · 2023 – (expected graduation: 2027)",
+      eduDeg3: "Thesis: Performance Analysis of Lightweight Cryptographic Algorithms for Resource-Constrained Systems",
+      eduSchool3: "Department of Foundations of Computer Science · supervisor: Dr. József Békési",
+      eduMeta3: "2026 · AES, SPECK, LEA, Ascon · STM32L432KC (ARM Cortex-M4)",
+      eduDeg2: "Secondary school leaving exam — advanced-level mathematics, physics elective",
+      eduSchool2: "Nagy Lajos Grammar School of the Cistercian Order, Pécs",
+      eduMeta2: "2019 – 2023 · advanced computer science and mathematics class",
+      courseTitle: "Relevant coursework",
+      courses: ["Programming (C, Java)", "Microcontroller Application Technology Lab (C)", "Control Engineering", "PLC and SCADA Systems", "Industrial Networks", "Measurement and Data Collection", "Intelligent Systems", "Databases", "Mobile Application Development", "Fundamentals of Software Development"],
+      projEyebrow: "Projects · Chronological",
       projHeading: "Projects",
       allRepos: "All repos",
-      projCat1: "Software Dev · 2026", 
-      projCat2: "Software Dev · 2025–2026",
-      projCat3: "Microcontrollers · 2025–2026", 
+      projCat1: "Software development · 2026",
+      projCat2: "Software development · 2025–2026",
+      projCat3: "Microcontrollers · 2025–2026",
       projCat4: "Robotics · 2025",
-      projCat5: "Mobile App · 2025", 
+      projCat5: "Mobile app · 2025",
       projCat6: "Electronics · 2024–2025",
-      projCat7: "Digital Tech · 2024–2025", 
+      projCat7: "Digital electronics · 2024–2025",
       projCat8: "Database · 2024",
-      projCat9: "Web Dev · 2023–2024",
-      projCat10: "Measurement Tech · 2026", 
-      projCat11: "PLC & SCADA · 2026", 
-      projCat12: "Intelligent Systems · 2025-2026",
-      projCat13: "Computer Graphics · 2025-2026",
-      projCat14: "Internship · Embedded Systems · 2026", 
-      projTitle1: "Who Wants to Be a Millionaire — Software Development Project",
-      projTitle2: "Mario — Java Game",
+      projCat9: "Web development · 2023–2024",
+      projCat10: "Measurement · 2026",
+      projCat11: "PLC and SCADA · 2026",
+      projCat12: "Intelligent systems · 2025–2026",
+      projCat13: "Computer graphics · 2025–2026",
+      projCat14: "Internship · Embedded systems · 2026",
+      projCat15: "Thesis · Embedded systems · 2026",
+      projCat16: "K&H STEM entry · Machine learning · 2026",
+      projTitle16: "NORMA – Vishing Detection in Hungarian Phone Calls",
+      projDesc16: "A real-time, explainable prototype for detecting scam calls, built for the K&H STEM 2026 competition. Fine-tuned huBERT models read the Whisper transcript of the call and recognise the caller's claimed role and what they ask for. A role–request norm matrix decides whether the request is unusual, and each alert comes with a reason (e.g. “the caller claims to be the bank and asks for an SMS code”). AUC of about 0.97 on synthetic test sets and 0.91 on 24 real call recordings.",
+      projTitle1: "Who Wants to Be a Millionaire – Quiz Game",
+      projTitle2: "Mario – Java Game",
       projTitle3: "Microcontroller Application Technology Lab",
-      projTitle4: "Towers of Hanoi — ABB Industrial Robot",
+      projTitle4: "Towers of Hanoi – ABB Industrial Robot",
       projTitle5: "Museum Ticket Buyer App",
-      projTitle6: "Electronics Laboratory Reports",
-      projTitle7: "Digital Laboratory Reports",
+      projTitle6: "Electronics Lab – Reports",
+      projTitle7: "Digital Lab – Reports",
       projTitle8: "Research Grant Management System",
-      projTitle9: "Online Lottery Web Application",
-      projTitle10: "Measurement and Data Collection Laboratory Reports",
-      projTitle11: "PLCs and SCADA Systems",
-      projTitle12: "Intelligent Systems Laboratory",
-      projTitle13: "Computer Graphics — 3D Forest Scene",
+      projTitle9: "Online Lottery Web App",
+      projTitle10: "Measurement and Data Collection Lab – Reports",
+      projTitle11: "PLC and SCADA Systems",
+      projTitle12: "Intelligent Systems Lab",
+      projTitle13: "Computer Graphics – 3D Forest Scene",
       projTitle14: "STM32-Based Embedded System Development",
-      projDesc1: "A Python quiz game inspired by \"Who Wants to Be a Millionaire\". Features include randomised answer shuffling with dynamic correctness validation, true/false question support, and a custom database of 25+ questions.",
-      projDesc2: "A Mario-inspired Java game implementing classic platformer mechanics — movement, collision detection, and game logic — built with clean object-oriented design.",
-      projDesc3: "Assignments covering Port I/O, interrupt handling, timers, display control, A/D conversion, and serial communication — from the 2025/26 autumn semester.",
-      projDesc4: "Programming an ABB industrial robot in RAPID to solve the Towers of Hanoi problem, with full motion path planning and simulation in RobotStudio.",
-      projDesc5: "An Android ticketing application for museums with Google API and Firebase integration, featuring a Material Design UI and role-based access control.",
-      projDesc6: "Documentation of experiments and practical exercises for the Electronics Laboratory course — 2024/25 autumn semester.",
-      projDesc7: "Documentation of experiments and practical work for the Digital Laboratory course — 2024/25 spring semester.",
-      projDesc8: "A 3NF-normalised MySQL database for managing research grants, backed by a PHP application with automated status tracking, document management, and role-based access control (admin, supervisor).",
-      projDesc9: "A full-stack lottery web application with a responsive HTML5/CSS3 frontend, cross-browser compatibility, and a PHP/MySQL backend.",
-      projDesc10: "Jupyter Notebook-based measurement assignments and documentation for the Measurement & Data Collection laboratory course — 2025/26 spring semester.",
-      projDesc11: "Assignments and documentation for the PLCs and SCADA Systems course — 2025/26 spring semester. Programming and simulation of industrial automation processes.",
-      projDesc12: "Lab assignments and documentation for the Intelligent Systems course — 2025/26 autumn semester.",
-      projDesc13: "3D forest objects (trees, terrain, skybox) created using HTML and the Three.js library in WebStorm IDE — 2025/26 autumn semester.",
-      projDesc14: "Professional internship at Optin Informatikai és Szolgáltató Kft., contributing to the development of embedded software for a meteorological station. STM32 microcontrollers and FreeRTOS, low-level sensor integration, Modbus, I2C and UART communication, energy-efficient operation, and functional validation.",
-      skillsEyebrow: "Skills", 
-      skillsHeading: "Skills & Tools",
-      skillLevelsTitle: "Proficiency Levels",
-      lvlIntermediate: "Intermediate", 
-      lvlBeginner: "Beginner",
-      skillGroup1: "Programming Languages", 
+      projTitle15: "Benchmarking Lightweight Cryptography on STM32",
+      projDesc1: "A Python quiz game modelled on “Who Wants to Be a Millionaire”: shuffled answers, answer checking, true/false questions and more than 25 original questions.",
+      projDesc2: "A Mario-inspired platformer in Java: object-oriented design, movement, collision detection and game logic.",
+      projDesc3: "Port I/O, interrupts, timers, display control, A/D conversion and serial communication – 2025/26 autumn semester.",
+      projDesc4: "Programming an ABB industrial robot in RAPID to solve the Towers of Hanoi, with path planning and simulation in RobotStudio.",
+      projDesc5: "An Android ticketing app for museums with Google API and Firebase integration, a Material Design UI and role-based access.",
+      projDesc6: "Documentation of measurements and practical exercises for the Electronics Lab course – 2024/25 autumn semester.",
+      projDesc7: "Documentation of measurements and practical exercises for the Digital Lab course – 2024/25 spring semester.",
+      projDesc8: "A 3NF-normalised MySQL database for managing research grants, with a PHP back end for status tracking, document handling and role-based access (admin, topic lead).",
+      projDesc9: "A lottery game as a web app: responsive HTML5/CSS3 front end with a PHP and MySQL back end.",
+      projDesc10: "Measurement assignments and documentation in Jupyter Notebook for the Measurement and Data Collection Lab course – 2025/26 spring semester.",
+      projDesc11: "Assignments and documentation for the PLC and SCADA Systems course: programming and simulating industrial automation processes – 2025/26 spring semester.",
+      projDesc12: "Lab assignments and documentation for the Intelligent Systems course – 2025/26 autumn semester.",
+      projDesc13: "A 3D forest scene (trees, terrain, sky) built with Three.js in WebStorm – 2025/26 autumn semester.",
+      projDesc14: "Internship at Optin Informatikai és Szolgáltató Kft.: developing the embedded software of a weather station on an STM32 microcontroller under FreeRTOS. Sensor interfacing over I²C and UART, Modbus communication, low-power operation and functional testing.",
+      projDesc15: "Comparison of AES-128, SPECK 128/128, LEA-128 and Ascon-AEAD128 on an STM32L432KC microcontroller across six compiler optimisation levels. Own C benchmark firmware (cycle counting with the DWT unit, self-check against official test vectors) and Python evaluation of code size and stack usage.",
+      tagSwProc: "Software development process",
+      tagGameDev: "Game development",
+      tagMcu: "Microcontroller",
+      tagDaq: "Data acquisition",
+      tagAutomation: "Automation",
+      tagIntSys: "Intelligent systems",
+      tag3d: "3D graphics",
+      tagElectronics: "Electronics",
+      tagDocs: "Documentation",
+      tagDigital: "Digital electronics",
+      tagCrypto: "Cryptography",
+      skillsEyebrow: "Skills",
+      skillsHeading: "Skills and tools",
+      skillGroup6: "Embedded systems",
+      skillGroup8: "Machine learning and speech",
+      skillGroup1: "Programming languages",
+      skillGroup4: "Automation and robotics",
       skillGroup2: "Databases",
-      skillGroup3: "Web Development", 
-      skillGroup4: "Robotics",
-      skillGroup5: "Tools & Platforms",
-      contactEyebrow: "Contact", 
-      contactHeading: "Get in Touch",
-      contactBlurb: "I am open to new opportunities, collaborations, and professional conversations. Whether you have a question, an idea, or a project proposal — feel free to reach out.",
-      formLabelName: "Your Name", 
+      skillGroup3: "Web development",
+      skillGroup5: "Tools and platforms",
+      skillGroup7: "Languages",
+      langHu: "Hungarian – native",
+      langEn: "English – B2",
+      contactEyebrow: "Contact",
+      contactHeading: "Get in touch",
+      contactBlurb: "I am looking for an entry-level position in embedded software development or industrial automation. If you have an opening, or a question about one of my projects, feel free to write to me.",
+      formLabelName: "Your name",
       formPhName: "e.g. Jane Smith",
-      formLabelEmail: "Email Address", 
+      formLabelEmail: "Email address",
       formPhEmail: "jane@example.com",
-      formLabelMsg: "Message", 
-      formPhMsg: "Hi Barna, I would love to...",
-      submitBtn: "Send Message",
+      formLabelMsg: "Message",
+      formPhMsg: "Hi Barna, I'm writing because...",
+      submitBtn: "Send message",
+      sending: "Sending...",
+      formSuccess: "✓ Thanks, your message has been sent. I'll get back to you soon.",
+      formError: "✗ Something went wrong. Please try again or send me an email.",
       phoneLabel: "Phone",
       footerCopy: "© 2026 Barna Kárász · Szeged, Hungary"
     }
